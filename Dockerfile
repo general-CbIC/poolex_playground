@@ -7,9 +7,9 @@
 # This file is based on these images:
 #
 #   - https://hub.docker.com/r/hexpm/elixir/tags - for the build image
-#   - https://hub.docker.com/_/debian/tags?name=trixie-20260223-slim - for the release image
+#   - https://hub.docker.com/_/debian/tags?name=trixie-20261123-slim - for the release image
 #   - https://pkgs.org/ - resource for finding needed packages
-#   - Ex: docker.io/hexpm/elixir:1.18.4-erlang-28.0.2-debian-trixie-20260223-slim
+#   - Ex: docker.io/hexpm/elixir:1.20.5-erlang-29.1.3-debian-trixie-20261123-slim
 #
 ARG ELIXIR_VERSION=1.20.5
 ARG OTP_VERSION=29.1.3
