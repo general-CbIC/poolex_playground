@@ -27,7 +27,7 @@ mix test --failed
 mix format
 ```
 
-Toolchain is pinned in `.tool-versions` (Erlang 28.4.1 / Elixir 1.19.5-otp-28). `mix precommit` runs in `:test`
+Toolchain is pinned in `.tool-versions` (Erlang 29.1.3 / Elixir 1.20.5-otp-29). `mix precommit` runs in `:test`
 env via the `cli/0` `preferred_envs` setting.
 
 `mix check` is configured in `.check.exs` (doctor/ex_doc/gettext are off: this is an app, not a library) and runs
